@@ -5,4 +5,5 @@ Matriz = [
 ]
 
 transpuesta = list(map(lambda *fila: list(fila), *Matriz))
-print(transpuesta)
+for fila in transpuesta:
+    print(fila)
